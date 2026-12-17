@@ -1,0 +1,8 @@
+# bp2 security test (Mergify bounty). Control rule on the default branch.
+pull_request_rules:
+  - name: bp2 control comment
+    conditions:
+      - label=bp2-ctl
+    actions:
+      comment:
+        message: "bp2 control: comment from the default-branch config"
